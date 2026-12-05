@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Privacy Policy — Solanki Digital Store</title>
+  <meta name="description" content="Official Privacy Policy for the Solanki Digital Store Android User App (com.aistudio.solankistore.kxmpzq)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/png" href="./assets/solanki-logo.png" />
+  <style>
+    :root {
+      --bg: #f4f7fc;
+      --surface: #ffffff;
+      --surface-alt: #eef2ff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1447e6;
+      --secondary: #8b1fff;
+      --border: #e2e8f0;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0f1e;
+        --surface: #111933;
+        --surface-alt: #182347;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --primary: #60a5fa;
+        --secondary: #a855f7;
+        --border: #233056;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Plus Jakarta Sans", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      background: linear-gradient(135deg, #00d4ff 0%, #1447e6 55%, #8b1fff 100%);
+      color: #ffffff;
+      padding: 36px 20px 44px;
+      text-align: center;
+    }
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .topbar h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    .topbar p {
+      margin: 0;
+      font-size: 14.5px;
+      opacity: 0.92;
+    }
+    .container {
+      max-width: 860px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: clamp(20px, 4vw, 36px);
+      box-shadow: var(--shadow);
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+      padding: 16px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .meta-item small {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--muted);
+    }
+    .meta-item strong {
+      font-size: 14px;
+      word-break: break-word;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    h2:first-of-type {
+      margin-top: 6px;
+      padding-top: 0;
+      border-top: none;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 14.8px;
+    }
+    li { margin-bottom: 7px; }
+    li strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      background: var(--surface-alt);
+      color: var(--primary);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .notice-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .contact-box {
+      margin-top: 20px;
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .contact-box a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+    .footer-actions {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .btn-home {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 9px 16px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="badge">ANDROID USER APP &bull; PRIVACY POLICY</div>
+      <h1>Solanki Digital Store</h1>
+      <p>Official Privacy Policy for the Solanki Digital Store Android Application</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <div class="meta-grid">
+        <div class="meta-item">
+          <small>Application Name</small>
+          <strong>Solanki Digital Store (User App)</strong>
+        </div>
+        <div class="meta-item">
+          <small>Android Package ID</small>
+          <strong><code>com.aistudio.solankistore.kxmpzq</code></strong>
+        </div>
+        <div class="meta-item">
+          <small>Effective Date</small>
+          <strong>December 4, 2026</strong>
+        </div>
+        <div class="meta-item">
+          <small>Support Contact</small>
+          <strong>solankimr164@gmail.com</strong>
+        </div>
+      </div>
+
+      <p>
+        This Privacy Policy describes how <strong>Solanki Digital Store</strong> ("we", "our", or "the App") collects, uses, stores, and protects user information when you use the Solanki Digital Store Android User Application. By creating an account or using the App, you agree to the practices described below.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>We collect only the minimum information required to operate the store, verify purchases, and deliver digital products securely:</p>
+      <ul>
+        <li><strong>Account &amp; Profile Data:</strong> Full name, email address, unique user ID, and optional profile photo provided through Google Sign-In (Android Credential Manager) or Email/Password registration.</li>
+        <li><strong>Purchase &amp; Order Verification Details:</strong> Product selection, coupon code usage, payment method chosen (Easypaisa, Bank Transfer, or WhatsApp), sender account name, sender account number, and payment proof screenshots uploaded manually by you during checkout.</li>
+        <li><strong>Community &amp; Customer Support Data:</strong> Messages, polls, comments, emoji reactions, live support chat messages, support tickets, and refund requests that you voluntarily submit inside the App.</li>
+        <li><strong>App Preferences &amp; Offline Library Files:</strong> Light/dark theme preference saved locally on your device and any digital course videos, documents, or guides you explicitly choose to save for offline viewing.</li>
+      </ul>
+
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li>To authenticate your account and sync your purchased library across sessions.</li>
+        <li>To verify manual payment proofs, process orders, and approve or manage product access and eligible refunds.</li>
+        <li>To display protected digital content (courses, PDFs, software links, and mobile packages) and prevent unauthorized redistribution using anti-piracy watermarks (such as your registered account email).</li>
+        <li>To deliver order verification updates, support replies, and store notifications.</li>
+        <li>To prevent fraud, spam, or abuse in community and store services.</li>
+      </ul>
+
+      <div class="notice-box">
+        <strong>No Sale of Personal Data:</strong> We do <strong>not</strong> sell, rent, or trade your personal data to third-party data brokers or advertising networks, and we do not show third-party ad SDK trackers.
+      </div>
+
+      <h2>3. Android App Permissions</h2>
+      <p>The Solanki Digital Store User App follows a least-privilege permission model:</p>
+      <ul>
+        <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> Used to connect securely over HTTPS to our cloud backend for login, store catalog browsing, checkout, and content streaming.</li>
+        <li><strong><code>POST_NOTIFICATIONS</code> (Optional, Android 13+):</strong> Requested only to send order approvals, support chat replies, and important store alerts if you allow notifications.</li>
+        <li><strong><code>VIBRATE</code>:</strong> Used for standard notification and interactive UI haptic feedback.</li>
+        <li><strong>Media &amp; Photo Selection:</strong> Image uploads (profile photos and payment proof screenshots) use the zero-permission Android System Photo Picker. The App does <strong>not</strong> request access to contacts, SMS, call logs, background location, microphone, or broad external storage.</li>
+      </ul>
+
+      <h2>4. Third-Party Cloud Services</h2>
+      <p>To provide real-time authentication, cloud storage, and instant library delivery, the App relies on trusted Google Firebase infrastructure:</p>
+      <ul>
+        <li><strong>Google Firebase Authentication &amp; Google Sign-In:</strong> Manages secure sign-in and account credentials.</li>
+        <li><strong>Google Cloud Firestore:</strong> Stores store catalog metadata, user profiles, orders, purchase records, support tickets, and community activity.</li>
+        <li><strong>Firebase Cloud Storage:</strong> Securely hosts digital product deliverables and authorized media files.</li>
+      </ul>
+      <p>
+        If you tap external links (such as WhatsApp Support or external software download links), those services are governed by their own respective privacy policies.
+      </p>
+
+      <h2>5. Data Security &amp; Retention</h2>
+      <p>
+        All network communication between the App and backend servers is encrypted in transit using HTTPS/TLS. Access to user purchases, orders, chats, and private deliverables is strictly enforced through server-side authentication and Firebase security rules.
+      </p>
+      <p>
+        We retain your account and order history only for as long as necessary to maintain your licensed digital library access, verify transactions, and comply with legal or anti-fraud obligations.
+      </p>
+
+      <h2>6. User Rights &amp; Account / Data Deletion</h2>
+      <ul>
+        <li><strong>Update Profile:</strong> You may edit your display name and profile picture directly inside the App under <em>Profile &rarr; Edit Profile</em>.</li>
+        <li><strong>Offline Downloads:</strong> You can delete locally cached offline files at any time from <em>Profile &rarr; Downloads</em> or by uninstalling the App.</li>
+        <li><strong>Request Account or Data Deletion:</strong> You may request deletion of your account and associated personal data by opening a ticket under <em>Profile &rarr; Help Center</em> or emailing us at <a href="mailto:solankimr164@gmail.com">solankimr164@gmail.com</a> from your registered email address.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Solanki Digital Store is intended for general audiences and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us so we can promptly remove it.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically as new features or legal requirements arise. Updates will be posted on this page with an updated Effective Date and reflected inside the App under <em>About, Terms &amp; Privacy</em>.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <div class="contact-box">
+        <p style="margin:0 0 6px;color:var(--text);"><strong>Solanki Digital Store Support</strong></p>
+        <p style="margin:0 0 4px;">Email: <a href="mailto:solankimr164@gmail.com">solankimr164@gmail.com</a></p>
+        <p style="margin:0;">Support Center: Available inside the App (<em>Profile &rarr; Help Center</em> or <em>Chat with Support</em>)</p>
+      </div>
+
+      <div class="footer-actions">
+        <span>&copy; 2026 Solanki Digital Store. All rights reserved.</span>
+        <a class="btn-home" href="./index.html">Back to Store</a>
+      </div>
+    </article>
+  </main>
+</body>
+  </html>
+  
